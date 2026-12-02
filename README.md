@@ -1,6 +1,6 @@
-# Portfolio-
+# Portfolio
 <div align="center">
-
+<img src="photo.jpg" alt="Bacem SMIRANI" width="150" height="150">
 # Bacem SMIRANI
 
 **Étudiant en M1 Programme Grande École, spécialité Finance — Grenoble École de Management**
