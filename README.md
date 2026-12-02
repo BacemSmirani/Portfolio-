@@ -5,7 +5,7 @@
 
 **Étudiant en M1 Programme Grande École, spécialité Finance — Grenoble École de Management**
 
-📍 Paris, France · 🎯 À la recherche d'une alternance en **finance d'entrprise** /**audit** / **contrôle de gestion**
+📍 Paris, France · 🎯 À la recherche d'une alternance en **finance d'entrprise** / **audit** / **contrôle de gestion**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-bacem--smirani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bacem-smirani/)
 [![Email](https://img.shields.io/badge/Email-smiranibacem@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:smiranibacem@gmail.com)
