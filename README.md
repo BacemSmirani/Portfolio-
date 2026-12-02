@@ -1,11 +1,15 @@
-# Portfolio
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2B5B,100:1E88E5&height=170&section=header&text=Bacem%20SMIRANI&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Finance%20%C2%B7%20Audit%20%C2%B7%20Contr%C3%B4le%20de%20gestion&descAlignY=60&descSize=18" alt="Bacem SMIRANI" width="100%">
+
 <img src="photo.jpg" alt="Bacem SMIRANI" width="150" height="150">
-# Bacem SMIRANI
 
 **Étudiant en M1 Programme Grande École, spécialité Finance — Grenoble École de Management**
 
-📍 Paris, France · 🎯 À la recherche d'une alternance en **finance d'entrprise** / **audit** / **contrôle de gestion**
+📍 Paris, France · 🎯 À la recherche d'une alternance en **finance d'entreprise** / **audit** / **contrôle de gestion**
+
+![GEM](https://img.shields.io/badge/Grenoble_École_de_Management-M1_PGE_Finance-0F2B5B?style=for-the-badge)
+![Statut](https://img.shields.io/badge/Recherche-Alternance-2E7D32?style=for-the-badge)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-bacem--smirani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bacem-smirani/)
 [![Email](https://img.shields.io/badge/Email-smiranibacem@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:smiranibacem@gmail.com)
@@ -67,7 +71,12 @@ Intéressé par la **finance d'entreprise** et l'**analyse financière**, je rec
 ## 🛠️ Compétences
 
 **Finance & assurance**
-`Analyse des risques (DDPE, Cyber, stocks, actifs industriels)` · `Calcul de primes d'assurance` · `Expertise préalable & évaluation d'actifs` · `Suivi des KPI` · `Clôture mensuelle & P&L` · `Rapprochements bancaires`
+![Analyse des risques](https://img.shields.io/badge/Analyse_des_risques-DDPE_·_Cyber_·_Stocks-0F2B5B?style=flat-square)
+![Primes](https://img.shields.io/badge/Calcul_de_primes-d'assurance-1565C0?style=flat-square)
+![Expertise](https://img.shields.io/badge/Expertise_préalable-évaluation_d'actifs-1E88E5?style=flat-square)
+![KPI](https://img.shields.io/badge/Suivi_des-KPI-00897B?style=flat-square)
+![Clôture](https://img.shields.io/badge/Clôture_mensuelle-P&L-2E7D32?style=flat-square)
+![Rapprochements](https://img.shields.io/badge/Rapprochements-bancaires-6A1B9A?style=flat-square)
 
 **Outils**
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
@@ -108,5 +117,7 @@ Football · Musculation · Marchés financiers · Psychologie · Cultures intern
 <div align="center">
 
 📫 **Ouvert aux opportunités d'alternance en audit et contrôle de gestion — n'hésitez pas à me contacter !**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2B5B,100:1E88E5&height=100&section=footer" alt="" width="100%">
 
 </div>
