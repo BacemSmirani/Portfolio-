@@ -71,6 +71,7 @@ Intéressé par la **finance d'entreprise** et l'**analyse financière**, je rec
 ## 🛠️ Compétences
 
 **Finance & assurance**
+![Consolidation et fiabilisation des données](https://img.shields.io/badge/Consolidation_et_fiabilisation_des_données-0F2B5B?style=flat-square)
 ![Analyse des risques](https://img.shields.io/badge/Analyse_des_risques-DDPE_·_Cyber_·_Stocks-0F2B5B?style=flat-square)
 ![Primes](https://img.shields.io/badge/Calcul_de_primes-d'assurance-1565C0?style=flat-square)
 ![Expertise](https://img.shields.io/badge/Expertise_préalable-évaluation_d'actifs-1E88E5?style=flat-square)
