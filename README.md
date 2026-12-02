@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2B5B,100:1E88E5&height=170&section=header&text=Bacem%20SMIRANI&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Finance%20%C2%B7%20Audit%20%C2%B7%20Contr%C3%B4le%20de%20gestion&descAlignY=60&descSize=18" alt="Bacem SMIRANI" width="100%">
 
-<img src="photo.jpg" alt="Bacem SMIRANI" width="150" height="150">
+
 
 **Étudiant en M1 Programme Grande École, spécialité Finance — Grenoble École de Management**
 
